@@ -2,7 +2,11 @@
 
 GoodFellas' RE:IMAGINE 2026 project for HED8-THK-04 compares municipal project portfolios under a fixed budget.
 
-## Run the first milestone
+## Browser prototype
+
+Download `index.html` and open it in a browser. Change the budget or balanced ward floor and select Compare scenarios. The standalone page includes the five-project synthetic pilot. Its portfolio choices were checked against the Python solver across budgets 0–25 lakh and coverage floors 0–4. Public hosting is pending.
+
+## Command-line demo
 
 With Python 3.8 or later, run from the repository root:
 
@@ -19,4 +23,4 @@ At ₹10 lakh, popularity funds the Central park and footpath. Need and balanced
 
 ## Architecture and next milestone
 
-The current implementation is a command-line reference solver that enumerates portfolios for small datasets. Its results provide test cases for the planned OR-Tools engine. The next milestone is a FastAPI endpoint for scenario comparison, followed by the Next.js planner dashboard, PostgreSQL-backed proposal review, and Tamil/English resident intake. Deployment and user validation are pending.
+The browser planner mirrors a command-line reference solver that enumerates portfolios for small datasets. Its results provide test cases for the planned OR-Tools engine. The next milestone is a FastAPI endpoint for scenario comparison, followed by the Next.js planner dashboard, PostgreSQL-backed proposal review, and Tamil/English resident intake. Deployment and user validation are pending.
